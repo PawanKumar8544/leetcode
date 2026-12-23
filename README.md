@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/PawanKumar8544/leetcode/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/PawanKumar8544/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/PawanKumar8544/leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2262-total-appeal-of-a-string](https://github.com/PawanKumar8544/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2540-minimum-common-value](https://github.com/PawanKumar8544/leetcode/tree/master/2540-minimum-common-value) |
 | [2615-sum-of-distances](https://github.com/PawanKumar8544/leetcode/tree/master/2615-sum-of-distances) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/PawanKumar8544/leetcode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PawanKumar8544/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PawanKumar8544/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PawanKumar8544/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2262-total-appeal-of-a-string](https://github.com/PawanKumar8544/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/PawanKumar8544/leetcode/tree/master/2409-count-days-spent-together) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/PawanKumar8544/leetcode/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PawanKumar8544/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/PawanKumar8544/leetcode/tree/master/1872-stone-game-viii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/PawanKumar8544/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PawanKumar8544/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/PawanKumar8544/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2463-minimum-total-distance-traveled](https://github.com/PawanKumar8544/leetcode/tree/master/2463-minimum-total-distance-traveled) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PawanKumar8544/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2573-find-the-string-with-lcp](https://github.com/PawanKumar8544/leetcode/tree/master/2573-find-the-string-with-lcp) |
